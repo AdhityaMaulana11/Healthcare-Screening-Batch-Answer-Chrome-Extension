@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Healthcare screening batch answer extension",
+  "version": "4.0",
+  "description": "Batch answering health screening form.",
+  "permissions": ["scripting", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
